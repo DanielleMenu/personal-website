@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Project Placeholder</title>
+  <desc id="desc">Abstract illustration placeholder for project case study.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <g fill="none" stroke="#2563eb" stroke-width="2" opacity="0.9">
+    <rect x="80" y="90" width="260" height="120" rx="12"/>
+    <rect x="370" y="140" width="340" height="160" rx="12"/>
+    <path d="M340 150h30M340 185h80M340 220h45"/>
+    <circle cx="600" cy="90" r="34"/>
+  </g>
+  <text x="80" y="360" fill="#0f172a" font-size="34" font-family="Inter, Segoe UI, sans-serif" font-weight="700">Case Study Visual</text>
+  <text x="80" y="395" fill="#334155" font-size="18" font-family="Inter, Segoe UI, sans-serif">Replace with project screenshots, dashboards, or diagrams.</text>
+</svg>

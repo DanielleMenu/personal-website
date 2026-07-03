@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Danielle Menuhin</title>
+    <meta name="description" content="Contact Danielle Menuhin for consulting, advisory, and speaking engagements in AI data operations and quality." />
+    <meta property="og:title" content="Contact | Danielle Menuhin" />
+    <meta property="og:description" content="Reach out for consulting, advisory projects, and conference speaking inquiries." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://daniellemenuhin.com/contact.html" />
+    <meta property="og:image" content="https://daniellemenuhin.com/assets/images/project-placeholder.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Contact | Danielle Menuhin" />
+    <meta name="twitter:description" content="Contact for AI data operations consulting and speaking." />
+    <link rel="canonical" href="https://daniellemenuhin.com/contact.html" />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div data-component="navbar"></div>
+
+    <main id="main-content">
+      <section class="hero">
+        <div class="container reveal">
+          <span class="tag">Contact</span>
+          <h1>Let's build something useful.</h1>
+          <p>
+            If your team needs stronger AI reliability through better data operations and human evaluation,
+            I'd be glad to discuss goals, constraints, and next steps.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container reveal grid grid-2">
+          <article class="card contact-card">
+            <h2 class="section-title" style="font-size: 1.5rem;">Contact Channels</h2>
+            <div class="grid">
+              <a class="card" href="mailto:hello@daniellemenuhin.com">
+                <span class="icon-line"><img class="icon" src="assets/icons/email.svg" alt="" />Email</span>
+                <p>hello@daniellemenuhin.com</p>
+              </a>
+              <a class="card" href="https://www.linkedin.com/in/daniellemenuhin" target="_blank" rel="noopener noreferrer">
+                <span class="icon-line"><img class="icon" src="assets/icons/linkedin.svg" alt="" />LinkedIn</span>
+                <p>Professional updates and speaking announcements.</p>
+              </a>
+              <a class="card" href="https://github.com/daniellemenuhin" target="_blank" rel="noopener noreferrer">
+                <span class="icon-line"><img class="icon" src="assets/icons/github.svg" alt="" />GitHub</span>
+                <p>Selected public work and technical artifacts.</p>
+              </a>
+              <article class="card">
+                <h3>Speaking Inquiries</h3>
+                <p>Share event details, audience profile, and objectives to discuss fit.</p>
+              </article>
+            </div>
+          </article>
+
+          <article class="card contact-card">
+            <h2 class="section-title" style="font-size: 1.5rem;">Send a Message</h2>
+            <form class="contact-form" data-contact-form aria-label="Contact form">
+              <label>
+                Name
+                <input type="text" name="name" required autocomplete="name" />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" required autocomplete="email" />
+              </label>
+              <label>
+                Company
+                <input type="text" name="company" autocomplete="organization" />
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="6" required></textarea>
+              </label>
+              <button class="button button-primary" type="submit">Send inquiry</button>
+              <p data-form-status aria-live="polite" style="color: var(--muted);"></p>
+            </form>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div data-component="footer"></div>
+
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
