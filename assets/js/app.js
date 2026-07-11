@@ -84,6 +84,32 @@
     });
   }
 
+  function setupCopyEmailButton() {
+    const copyButton = document.querySelector("[data-copy-email]");
+    const status = document.querySelector("[data-copy-email-status]");
+    if (!copyButton) {
+      return;
+    }
+
+    copyButton.addEventListener("click", async () => {
+      const email = copyButton.getAttribute("data-copy-email-value");
+      if (!email) {
+        return;
+      }
+
+      try {
+        await navigator.clipboard.writeText(email);
+        if (status) {
+          status.textContent = "Email copied to clipboard.";
+        }
+      } catch (_error) {
+        if (status) {
+          status.textContent = "Couldn't copy automatically. Please copy: " + email;
+        }
+      }
+    });
+  }
+
   applyTheme(getPreferredTheme());
 
   if (window.SiteComponents && typeof window.SiteComponents.mountAll === "function") {
@@ -95,4 +121,5 @@
   setupRevealAnimations();
   setCurrentYear();
   setupContactForm();
+  setupCopyEmailButton();
 })();

@@ -1,6 +1,5 @@
 const navItems = [
   { href: "index.html", label: "Home" },
-  { href: "about.html", label: "About" },
   { href: "projects.html", label: "Projects" },
   { href: "talks.html", label: "Talks" },
   { href: "contact.html", label: "Contact" }
@@ -36,7 +35,10 @@ function createNavbar() {
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header" aria-label="Main navigation">
       <div class="container nav-wrap">
-        <a class="brand" href="index.html">Danielle Menuhin</a>
+        <a class="brand" href="index.html" aria-label="Danielle Menuhin home">
+          <img class="brand-logo" src="assets/images/logo-square.png" alt="Danielle Menuhin logo" />
+          <span class="brand-text">Danielle Menuhin</span>
+        </a>
         <nav aria-label="Primary">
           <ul class="nav-links">${navLinksHtml(currentPath)}</ul>
         </nav>
@@ -63,7 +65,6 @@ function createFooter() {
       <div class="container footer-wrap">
         <p>(c) ${year} Danielle Menuhin. Building reliable AI systems with data operations discipline.</p>
         <nav class="footer-nav" aria-label="Footer">
-          <a href="about.html">About</a>
           <a href="projects.html">Projects</a>
           <a href="talks.html">Talks</a>
           <a href="contact.html">Contact</a>

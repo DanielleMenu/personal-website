@@ -23,7 +23,10 @@
       content="Independent advisor on AI data operations, taxonomy design, and data quality systems."
     />
     <link rel="canonical" href="https://daniellemenuhin.com/" />
-    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/icons/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -55,149 +58,47 @@
     <div data-component="navbar"></div>
 
     <main id="main-content">
-      <section class="hero">
+      <section class="hero hero-home">
         <div class="container reveal">
-          <span class="tag">AI Data Operations Advisory</span>
-          <h1>Reliable AI starts with reliable data operations.</h1>
-          <p>
-            I help product and ML teams build trustworthy AI through practical systems for data quality,
-            taxonomy design, and human judgment at scale.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="projects.html">View Projects</a>
-            <a class="button button-secondary" href="talks.html">Book a Talk</a>
+          <div class="hero-layout">
+            <div class="hero-copy">
+              <p class="hero-eyebrow">AI Data Operations • Human Judgment Systems</p>
+              <h1 class="hero-title">Hi, I'm Danielle.</h1>
+              <p class="hero-value">I like untangling <em>messy data</em>.</p>
+              <p class="hero-support">
+                Some people enjoy building models. I enjoy figuring out why the data behind them isn't working.<br>
+                I work across the entire AI data lifecycle-from annotating and reviewing data to designing the workflows,
+                taxonomies, and quality systems that make reliable AI possible.
+              </p>
+              <h3 class="hero-meta-title">Experience</h3>
+              <p class="hero-meta-line"><strong>9+ years in AI Data Operations</strong></p>
+              <p class="hero-meta-line">Hands-on annotation, taxonomy design, evaluation systems, and quality workflows.</p>
+              <h3 class="hero-meta-title">Community</h3>
+              <p class="hero-meta-line">Founder &amp; Community Lead, Data Operations IL</p>
+              <p class="hero-meta-line">Meetup Organizer, PyData Tel Aviv</p>
+              <p class="hero-meta-line">Organizing Committee Member, hayaData &amp; Data TLV</p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="contact.html">Tell me about your project</a>
+              </div>
+            </div>
+            <figure class="hero-media">
+              <img loading="lazy" src="assets/images/hero-hayadata-2025.jpg" alt="Danielle speaking at hayaData 2025" />
+            </figure>
           </div>
-          <ul class="highlight-list" aria-label="Core areas">
-            <li>Taxonomy Design</li>
-            <li>LLM Evaluation</li>
-            <li>Quality Assurance</li>
-            <li>Vendor Operations</li>
-          </ul>
         </div>
       </section>
 
       <section class="section">
         <div class="container reveal">
           <h2 class="section-title">Problems I Solve</h2>
-          <p class="section-intro">
-            Most AI failures are operational failures. These are the common points where quality breaks down,
-            and where structured interventions create measurable business value.
-          </p>
+
           <div class="grid grid-3">
-            <article class="card"><h3>Messy training data</h3><p>Reduces model reliability, driving rework and delayed launches.</p></article>
-            <article class="card"><h3>Inconsistent human labeling</h3><p>Creates noisy supervision and unstable model behavior in production.</p></article>
-            <article class="card"><h3>Poor taxonomy design</h3><p>Makes search, recommendations, and analytics less accurate and less explainable.</p></article>
-            <article class="card"><h3>Weak evaluation pipelines</h3><p>Teams ship blindly and discover quality issues after customer impact.</p></article>
-            <article class="card"><h3>Scaling annotation teams</h3><p>Growth without standards increases spend while quality drifts.</p></article>
-            <article class="card"><h3>Quality assurance gaps</h3><p>Undetected defects lead to trust erosion and higher support costs.</p></article>
-            <article class="card"><h3>LLM evaluation blind spots</h3><p>Without reliable checks, hallucinations and inconsistency become business risk.</p></article>
-            <article class="card"><h3>Knowledge organization debt</h3><p>Fragmented structures make AI-assisted workflows hard to scale across teams.</p></article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container reveal">
-          <h2 class="section-title">How I Help</h2>
-          <p class="section-intro">
-            Engagements are designed around outcomes: clearer decision systems, fewer data errors, and faster iteration cycles.
-          </p>
-          <div class="grid grid-3">
-            <article class="card"><h3>Taxonomy Design</h3><p>Create durable category systems that improve model performance and operational consistency.</p></article>
-            <article class="card"><h3>AI Data Operations</h3><p>Build repeatable processes for data intake, labeling, review, and governance.</p></article>
-            <article class="card"><h3>Human Evaluation Systems</h3><p>Design judgment frameworks that turn expert review into usable model feedback.</p></article>
-            <article class="card"><h3>Labeling Quality</h3><p>Define QA checkpoints and error taxonomy to reduce drift and ambiguity.</p></article>
-            <article class="card"><h3>Annotation Guidelines</h3><p>Write practical playbooks that make reviewer decisions consistent at scale.</p></article>
-            <article class="card"><h3>Workflow Design</h3><p>Align tools, people, and SLAs to remove bottlenecks in production pipelines.</p></article>
-            <article class="card"><h3>LLM Evaluation</h3><p>Implement metrics and rubrics tied to product-specific risk and utility.</p></article>
-            <article class="card"><h3>Vendor Operations</h3><p>Standardize expectations, QA loops, and communication across external labeling partners.</p></article>
-            <article class="card"><h3>Root Cause Analysis</h3><p>Find recurrent failure patterns and resolve them at system level, not symptom level.</p></article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container reveal">
-          <h2 class="section-title">Featured Projects</h2>
-          <div class="grid">
-            <article class="card project-card">
-              <div class="project-image">
-                <img loading="lazy" src="assets/images/project-placeholder.svg" alt="Taxonomy design case study visual placeholder" />
-              </div>
-              <div>
-                <h3>Large-Scale Taxonomy Redesign for Multi-Region Catalogs</h3>
-                <dl class="project-meta">
-                  <div><dt>Challenge</dt><dd>Legacy categories caused poor retrieval and conflicting labels.</dd></div>
-                  <div><dt>Solution</dt><dd>Built hierarchy rules and governance workflows with clear ownership.</dd></div>
-                  <div><dt>Tools</dt><dd>SQL, guideline docs, QA sampling, reviewer calibration sessions.</dd></div>
-                  <div><dt>Outcome</dt><dd>Improved consistency and reduced reclassification overhead.</dd></div>
-                </dl>
-              </div>
-            </article>
-            <article class="card project-card">
-              <div class="project-image">
-                <img loading="lazy" src="assets/images/project-placeholder.svg" alt="Human evaluation framework visual placeholder" />
-              </div>
-              <div>
-                <h3>LLM Annotation and Evaluation Framework for Product Teams</h3>
-                <dl class="project-meta">
-                  <div><dt>Challenge</dt><dd>Model quality varied by scenario, with unclear acceptance criteria.</dd></div>
-                  <div><dt>Solution</dt><dd>Introduced rubric-driven reviews and error taxonomy for fast iteration.</dd></div>
-                  <div><dt>Tools</dt><dd>Prompt tests, adjudication loops, evaluator training materials.</dd></div>
-                  <div><dt>Outcome</dt><dd>Faster releases with stronger confidence in model behavior.</dd></div>
-                </dl>
-              </div>
-            </article>
-          </div>
-          <p><a class="button button-secondary" href="projects.html">See all case studies</a></p>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container reveal">
-          <h2 class="section-title">Speaking</h2>
-          <div class="grid grid-2">
-            <article class="card talk-card">
-              <h3><span class="icon-line"><img class="icon" src="assets/icons/talk.svg" alt="" />Data Quality Is Product Quality</span></h3>
-              <p><strong>Conference:</strong> MLOps Community Summit</p>
-              <p><strong>Topic:</strong> Building practical evaluation systems for LLM-powered products.</p>
-              <p><a class="button button-secondary" href="talks.html">View Talk</a></p>
-            </article>
-            <article class="card talk-card">
-              <h3><span class="icon-line"><img class="icon" src="assets/icons/talk.svg" alt="" />The Hidden Cost of Labeling Inconsistency</span></h3>
-              <p><strong>Conference:</strong> Data + AI Tel Aviv</p>
-              <p><strong>Topic:</strong> How operational drift impacts AI reliability and budget.</p>
-              <p><a class="button button-secondary" href="talks.html">View Talk</a></p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container reveal">
-          <h2 class="section-title">Community Leadership</h2>
-          <div class="surface" style="padding: 1.3rem;">
-            <p>
-              I founded and organize <strong>Data Operations IL</strong>, a professional community focused on practical systems
-              for annotation workflows, quality standards, and responsible AI operations.
-            </p>
-            <ul class="highlight-list">
-              <li>Meetups</li>
-              <li>Speaking</li>
-              <li>Workshops</li>
-              <li>Knowledge sharing</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container reveal">
-          <h2 class="section-title">Testimonials</h2>
-          <div class="grid grid-3">
-            <article class="card testimonial-card"><p>"Placeholder testimonial: practical guidance that raised our evaluation quality bar."</p></article>
-            <article class="card testimonial-card"><p>"Placeholder testimonial: helped us connect business risk to annotation decisions."</p></article>
-            <article class="card testimonial-card"><p>"Placeholder testimonial: clear operating model for scaling data quality."</p></article>
+            <article class="card"><h3>Messy training data</h3><p>Training data accumulates inconsistencies over time. I help clean, review, and improve datasets while identifying the processes that caused quality issues in the first place.</p></article>
+            <article class="card"><h3>Inconsistent human judgment</h3><p>Different reviewers make different decisions. I design clearer guidelines, calibration processes, and QA loops that improve consistency.</p></article>
+            <article class="card"><h3>Taxonomies that no longer scale</h3><p>Categories evolve organically until they become difficult to maintain. I redesign taxonomy structures that support both people and machine learning.</p></article>
+            <article class="card"><h3>Weak evaluation pipelines</h3><p>Models improve only when evaluation is reliable. I build practical evaluation workflows that produce trustworthy signals.</p></article>
+            <article class="card"><h3>Annotation workflows under pressure</h3><p>As teams grow, quality often drops. I help improve reviewer workflows, onboarding, and quality control without sacrificing speed.</p></article>
+            <article class="card"><h3>Hidden quality issues</h3><p>Some quality problems aren't obvious until they're expensive. I investigate recurring patterns, review data, and identify where failures originate.</p></article>
           </div>
         </div>
       </section>
@@ -205,9 +106,10 @@
       <section class="section">
         <div class="container reveal">
           <div class="surface" style="padding: 1.6rem; text-align: center;">
-            <h2 class="section-title">Let's build better AI systems together.</h2>
-            <p class="section-intro" style="margin-inline: auto;">If your team is scaling AI features, I can help you strengthen the data operations behind them.</p>
-            <p><a class="button button-primary" href="contact.html">Start a Conversation</a></p>
+            <h2 class="section-title">Found yourself with a messy data problem?</h2>
+            <p class="section-intro" style="margin-inline: auto;">Those are my favorite.</p>
+            <p class="section-intro" style="margin-inline: auto;">Tell me what you're building, where things feel messy, and let's see if I can help bring some structure to it.</p>
+            <p><a class="button button-primary" href="contact.html">Tell me about your project</a></p>
           </div>
         </div>
       </section>
