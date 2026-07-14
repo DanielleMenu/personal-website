@@ -401,6 +401,21 @@ a {
   max-width: 18ch;
 }
 
+.contact-hero-title {
+  font-size: clamp(4rem, 8vw, 4.5rem) !important;
+  line-height: 1.03 !important;
+  max-width: 15ch !important;
+}
+
+.contact-hero-subtitle {
+  margin: 1rem 0 0;
+  font-size: clamp(2rem, 4.2vw, 2.25rem);
+  line-height: 1.15;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: color-mix(in srgb, var(--text) 90%, var(--accent));
+}
+
 .hero:not(.hero-home) p {
   margin-top: 1.2rem;
   max-width: 70ch;
@@ -557,6 +572,65 @@ a {
   height: 100%;
 }
 
+.talk-card .project-image {
+  aspect-ratio: 16 / 9;
+  background: color-mix(in srgb, var(--surface-soft) 86%, var(--surface));
+}
+
+.talk-card .project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.index-card-grid {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+.index-card {
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(17, 24, 39, 0.02) 0,
+      rgba(17, 24, 39, 0.02) 1px,
+      transparent 1px,
+      transparent 9px
+    ),
+    linear-gradient(180deg, #fffefc 0%, #fdfcf8 100%);
+  border: 1px solid color-mix(in srgb, var(--border) 84%, #d1d5db);
+  border-radius: 0.7rem;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, 0.08);
+  color: color-mix(in srgb, var(--text) 92%, #1f2937);
+  font-weight: 500;
+  line-height: 1.5;
+  min-height: 7.5rem;
+  padding: 1rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+:root[data-theme="dark"] .index-card {
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(248, 250, 252, 0.03) 0,
+      rgba(248, 250, 252, 0.03) 1px,
+      transparent 1px,
+      transparent 9px
+    ),
+    linear-gradient(180deg, #233145 0%, #1d2a3b 100%);
+  border-color: color-mix(in srgb, var(--border) 85%, #475569);
+  color: color-mix(in srgb, var(--text) 96%, #e2e8f0);
+  box-shadow: 0 3px 9px rgba(2, 6, 23, 0.32);
+}
+
 .case-study {
   display: grid;
   gap: 1rem;
@@ -583,15 +657,68 @@ a {
   margin-inline: auto;
 }
 
+.projects-grid .project-thumb {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 140px;
+  display: block;
+  margin-inline: auto;
+  border-radius: 0.55rem;
+  border: 1px dashed color-mix(in srgb, var(--border) 85%, #cbd5e1);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--surface-soft) 84%, var(--surface)) 0%, var(--surface) 100%);
+}
+
 .projects-grid .case-study .section-title {
-  font-size: clamp(1.1rem, 2.1vw, 1.3rem);
-  line-height: 1.22;
+  font-size: clamp(1.15rem, 2.15vw, 1.4rem);
+  line-height: 1.24;
+  color: color-mix(in srgb, var(--primary) 58%, var(--text));
+}
+
+:root[data-theme="dark"] .projects-grid .case-study .section-title {
+  color: color-mix(in srgb, var(--accent) 45%, var(--text));
 }
 
 .projects-grid .case-study p {
   margin: 0;
   font-size: 0.93rem;
-  line-height: 1.5;
+  line-height: 1.62;
+}
+
+.projects-grid .case-study .project-label {
+  color: #1d4ed8;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+:root[data-theme="dark"] .projects-grid .case-study .project-label {
+  color: #60a5fa;
+}
+
+.projects-grid .case-study .project-label-outcome {
+  color: #4ade80;
+}
+
+:root[data-theme="dark"] .projects-grid .case-study .project-label-outcome {
+  color: #86efac;
+}
+
+.projects-grid .case-study .key-insight-box {
+  margin-top: 0.3rem;
+  padding: 0.6rem 0.7rem;
+  border-radius: 0.55rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 24%, var(--border));
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+}
+
+.projects-grid .case-study .project-label-insight {
+  color: color-mix(in srgb, var(--accent) 65%, var(--primary));
+}
+
+:root[data-theme="dark"] .projects-grid .case-study .key-insight-box {
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
 }
 
 .projects-grid .project-image {
@@ -733,6 +860,10 @@ textarea {
   }
 
   .grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .index-card-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
