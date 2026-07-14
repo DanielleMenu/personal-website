@@ -63,7 +63,7 @@ function createFooter() {
   return `
     <footer class="site-footer">
       <div class="container footer-wrap">
-        <p>(c) ${year} Danielle Menuhin. Building reliable AI systems with data operations discipline.</p>
+        <p>(c) ${year} Danielle Menuhin.</p>
         <nav class="footer-nav" aria-label="Footer">
           <a href="projects.html">Projects</a>
           <a href="talks.html">Talks</a>
