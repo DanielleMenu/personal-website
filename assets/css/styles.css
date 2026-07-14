@@ -399,12 +399,13 @@ a {
 .hero-logo-mark {
   width: min(100%, 320px);
   padding: 1.25rem;
-  background: linear-gradient(135deg, color-mix(in srgb, var(--text) 92%, var(--primary)), color-mix(in srgb, var(--primary) 78%, var(--accent)));
+  background: rgba(255, 255, 255, 0.78);
   box-shadow: var(--shadow-md);
 }
 
-.hero-logo-mark img {
-  filter: brightness(0) invert(1);
+:root[data-theme="dark"] .hero-logo-mark {
+  background: rgba(248, 250, 252, 0.92);
+  box-shadow: 0 0 0 1px rgba(148, 163, 184, 0.32), 0 12px 30px rgba(2, 6, 23, 0.45);
 }
 
 .hero-media {
