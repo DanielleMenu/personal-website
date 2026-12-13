@@ -1,5 +1,6 @@
 const navItems = [
   { href: "index.html", label: "Home" },
+  { href: "experience.html", label: "Experience" },
   { href: "projects.html", label: "Projects" },
   { href: "talks.html", label: "Talks" },
   { href: "contact.html", label: "Contact" }
